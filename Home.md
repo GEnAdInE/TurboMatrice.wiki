@@ -5,3 +5,5 @@ Truc pas fait :
 Copy Constructor
 
 TypeInfo ??
+
+Faire une classe Exception
